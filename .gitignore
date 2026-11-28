@@ -28,3 +28,5 @@ replay_pid*
 out/
 # el driver JDBC sí se sube para que el proyecto funcione al clonarlo
 !conexionBaseDatos/lib/*.jar
+
+*.pdf
